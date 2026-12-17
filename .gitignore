@@ -1,0 +1,46 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/venv/
+
+# Node dependencies and build output
+node_modules/
+build/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+.antigravity-ide/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Older/base model checkpoints
+backend/best.pt
+backend/yolov8n.pt
+
+# Personal/demo video footage
+backend/videos/
+frontend_v2/public/vande_bharat.mp4
+# Older inactive frontend
+/frontend/
